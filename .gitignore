@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.cache/
+cache/
+data/
+outputs/
+models/
+results/
+*.log
+*.pt
+*.pth
+*.safetensors
+desktop.ini
+.DS_Store

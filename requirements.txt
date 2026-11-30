@@ -1,0 +1,13 @@
+# Install a CUDA-compatible PyTorch build separately for the target cluster.
+numpy>=1.26
+Pillow>=10.0
+PyYAML>=6.0
+torch>=2.6
+torchvision>=0.21
+transformers>=4.57,<5
+accelerate>=1.4
+peft>=0.14
+bitsandbytes>=0.45; platform_system != "Windows"
+qwen-vl-utils>=0.0.14
+safetensors>=0.5
+huggingface-hub>=0.34

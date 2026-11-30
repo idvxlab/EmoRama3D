@@ -1,0 +1,23 @@
+protocol: emorama3d
+project_root: ..
+paths:
+  dataset_root: data/emorama3d
+  distributions: data/emorama3d/Emotion
+  runs_dir: outputs
+  yaw_dir: cache/yaw
+split:
+  training_seeds: [42, 677, 3407]
+training:
+  supervision: full
+  input_kind: cubemap
+  augmentation: original
+  fixed_epochs: false
+  batch_size: 2
+  effective_batch_size: 8
+  loss_weights:
+    mean: 1.0
+    variance: 0.25
+    emotion: 1.0
+    auxiliary: 0.25
+    dist: 0.1
+    top3: 0.1
