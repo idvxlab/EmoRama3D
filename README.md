@@ -52,7 +52,7 @@ If you already have the dataset locally, configure `paths.dataset_root` and `pat
 
 ## Running Experiments
 
-### Main Benchmark (Table 4)
+### Main Benchmark
 
 Run the main experiments using four GPUs:
 
@@ -70,7 +70,7 @@ Model weights are automatically downloaded on first use.
 
 The experiment configurations and fixed scene-level splits are provided in `configs/` and `splits/`, respectively. Refer to the paper for details of the training protocol.
 
-### Yaw Augmentation Experiments (Table 5)
+### Yaw Augmentation Experiments
 
 Yaw-augmented images are not included in the distributed dataset. They are generated locally from the panoramic images during the experiment.
 
