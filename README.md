@@ -1,5 +1,6 @@
 # EmoRama3D
 
+[![Paper](https://img.shields.io/badge/Paper-arXiv-red)](https://arxiv.org/abs/2611.41312)
 [![Dataset](https://img.shields.io/badge/Dataset-Hugging%20Face-yellow)](https://huggingface.co/datasets/SII-iDVX/EmoRama3D)
 
 ## Abstract
@@ -108,6 +109,13 @@ Training logs and model outputs are saved in `outputs/`.
 
 ## Citation
 
-If you use EmoRama3D in your research, please cite the accompanying paper. The BibTeX entry will be provided with the public preprint release.
+If you use EmoRama3D in your research, please cite the paper:
+
 ```
+@article{liu2026emorama3d,
+  title   = {EmoRama3D: A Human-Annotated Dataset for Affective Perception in 3D Environments},
+  author  = {Liu, Qiqi and Dang, Shengqi and Li, Jiaxin and Zhang, Chenxi and Cao, Nan},
+  journal = {arXiv preprint arXiv:2611.41312},
+  year    = {2026}
+}
 ```
